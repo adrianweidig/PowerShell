@@ -1,0 +1,21 @@
+# PowerShell-Grundkurs und praktische Skripte
+
+> PowerShell-Kurs auf Deutsch mit Beispielen zu Text- und Dateiverarbeitung, objektorientierter Programmierung, grafischen Oberflächen und praktischen Windows-Skripten.
+
+German PowerShell lessons, exercises and Windows scripting examples. Some scripts require specific server features. Review scripts and prerequisites before running them.
+
+Die Projektpflege ruht seit dem 20.05.2026.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/PowerShell/main/README.md)
+- [Text, Zahlen und Befehle](https://github.com/adrianweidig/PowerShell/tree/main/Grundlagen)
+- [Dateien](https://github.com/adrianweidig/PowerShell/tree/main/Dateiverarbeitung)
+- [Objekte](https://github.com/adrianweidig/PowerShell/tree/main/OOP)
+- [Grafische Oberflächen](https://github.com/adrianweidig/PowerShell/tree/main/GUI)
+- [Anwendungsbeispiele](https://github.com/adrianweidig/PowerShell/tree/main/Praktische%20Skripte)
+- [Übungen](https://github.com/adrianweidig/PowerShell/tree/main/%C3%9Cbungen)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/PowerShell/main/LICENSE)

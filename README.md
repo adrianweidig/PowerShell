@@ -1,8 +1,16 @@
-# PowerShell (Wird seit 14.07.2023 nicht weiter bearbeitet)
+# PowerShell-Grundkurs und praktische Skripte
 
-> ab 20.05.2026 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 20.05.2026.
 
-Einführungskurs PowerShell Teil 1 und 2
+PowerShell-Kurs auf Deutsch mit Beispielen zu Text- und Dateiverarbeitung, objektorientierter Programmierung, grafischen Oberflächen und praktischen Windows-Skripten.
+
+**English** · German PowerShell lessons, exercises and Windows scripting examples. Some scripts require specific server features. Review scripts and prerequisites before running them.
+
+[Text, Zahlen und Befehle](Grundlagen) · [Dateien](Dateiverarbeitung) · [Objekte](OOP) · [llms.txt](llms.txt)
+
+Die Kursinhalte werden seit dem 14.07.2023 nicht mehr weiterentwickelt.
+
+## Hinweise zu Teil 1 und 2
 - Beachten Sie, dass manche PowerShell Funktionen möglicherweise erweiterte Features von Windows Servern etc. benötigt
 und auch größere Fehler verursachen kann.
 
